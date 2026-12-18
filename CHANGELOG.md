@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [3.6.1] - 2026-12-18
 
 ### Fixed
-- [SEC005] SQL Injection vulnerability (thanks to Animesh Gaurav from [WPScan / Automattic](https://wpscan.com)).
+- [SEC007] SQL Injection vulnerability (thanks to Animesh Gaurav from [WPScan / Automattic](https://wpscan.com)).
 - Some misaligned texts in the analytics viewer.
 
 ## [3.6.0] - 2026-11-24
