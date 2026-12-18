@@ -120,10 +120,11 @@ class Analytics {
 	 * @since    1.0.0
 	 */
 	public function __construct( $type, $start, $end, $reload ) {
+		global $wpdb;
 		if ( $start === $end ) {
-			$this->filter[] = "timestamp='" . $start . "'";
+			$this->filter[] = $wpdb->prepare( 'timestamp = %s', $start );
 		} else {
-			$this->filter[] = "timestamp>='" . $start . "' and timestamp<='" . $end . "'";
+			$this->filter[] = $wpdb->prepare( 'timestamp >= %s AND timestamp <= %s', $start, $end );
 		}
 		$this->start    = $start;
 		$this->end      = $end;

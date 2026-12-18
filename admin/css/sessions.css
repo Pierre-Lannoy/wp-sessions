@@ -343,14 +343,14 @@
     letter-spacing: var(--title-letter-spacing);
     color: var(--main-font-color);
     padding: 2px 8px;
-    vertical-align: text-bottom;
+    vertical-align: baseline;
 }
 
 .pose-subtitle {
     font-size: var(--subtitle-font-size);
     font-weight: var(--subtitle-font-weight);
     color: var(--aux-font-color);
-    vertical-align: middle;
+    vertical-align: baseline;
 }
 
 .pose-site {
@@ -381,7 +381,8 @@
 }
 
 .pose-datepicker {
-    margin-right: 8px;
+	margin-right: 8px;
+	margin-top: 8px;
     float: right;
     cursor: pointer;
     vertical-align: text-bottom;

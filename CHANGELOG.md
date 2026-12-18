@@ -3,6 +3,12 @@ All notable changes to **Sessions** are documented in this *changelog*.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and **Sessions** adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.6.1] - 2026-12-18
+
+### Fixed
+- [SEC005] SQL Injection vulnerability (thanks to Animesh Gaurav from [WPScan / Automattic](https://wpscan.com)).
+- Some misaligned texts in the analytics viewer.
+
 ## [3.6.0] - 2026-11-24
 
 ### Added
